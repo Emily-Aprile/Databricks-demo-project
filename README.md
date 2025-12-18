@@ -1,1 +1,1 @@
-demo repo for databricks
+demo repo for databricks connection
